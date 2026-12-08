@@ -70,16 +70,20 @@ https://github.com/marisa-baskin/unit8_lab1
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+
+- testSumRangeReverseOrder()
 
 ## What was the issue in the code?
--
+
+- the programmer did not account for the possibility that the start could be greater than the end
 
 ## What change did you make to fix it?
--
+
+- check if the start is less than/equal to end or start is greater than end, then iterate the correct way based on the comparison
 
 ## How did the tests help guide your fix?
--
+
+- the fact that only the one test that had the start greater than the end told me that it was an iteration order logic error
 
 ---
 
