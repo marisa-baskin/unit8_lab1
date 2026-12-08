@@ -90,26 +90,33 @@ https://github.com/marisa-baskin/unit8_lab1
 # Overall Reflection
 
 ## Which task was the easiest to fix? Why?
--
+
+- task 3 was easiest to fix because there was only one test that failed, and it was pretty straight-forward to fix
 
 ## Which task was the most difficult? Why?
--
+
+- task 1 was most difficult because I had to use the edge tests to determine the desired parameters and combinations of logic errors stacked, causing domino-like issues throughout program
 
 ## How did Git help you track your progress through the debugging process?
--
+
+- it provided a visual representation of the progress I was making
 
 ## Why is it important to make small, frequent commits when debugging code?
--
+
+- if I encounter an error, I can backlog until I find the cause of the error
 
 ## What did you learn about using JUnit tests to guide debugging?
--
+
+- JUnit tests can incrementally test code in little chunks at a time and making commits each time you modify that chunk of code based on the results of the test keeps a record and a recovery for the changes you make
 
 ---
 
 # Commit 5: Final Reflection
 
 ## What did you complete or update before making this final commit?
--
+
+- Add final reflection
 
 ## Why is it useful to document your work after completing a programming task?
--
+
+- it shows the changes you made and why you made them for clarity and recoverability 
