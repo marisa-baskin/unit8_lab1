@@ -1,36 +1,43 @@
 # Lab Reflection: Unit 8 Lab 1 - Git Version Control + Debugging (BuggyProgram)
 
 ## Student Name
-Enter your name here.
+Marisa Baskin
 
 ## GitHub Repository URL
-Paste your GitHub repository URL here.
+https://github.com/marisa-baskin/unit8_lab1
 
 ---
 
 # Commit 1: Initial Commit
 
 ## What did you include in this commit?
--
+
+- Initial commit: BuggyProgram starter with JUnit tests
 
 ## What was the purpose of this commit?
--
+
+- Represents the baseline of this project
 
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
--
+
+- testGrades()
+- testEdges()
 
 ## What was the issue in the code?
--
+
+- Producing output that was not expected
 
 ## What change did you make to fix it?
--
+
+- Swapped the "Exceeds" and "Meets" outputs and changed the parameters to be greater than or equals
 
 ## How did the tests help guide your fix?
--
+
+- It showed me which outputs were expected in the parameters of the score inputs
 
 ---
 
