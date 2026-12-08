@@ -33,7 +33,8 @@ https://github.com/marisa-baskin/unit8_lab1
 
 ## What change did you make to fix it?
 
-- Swapped the "Exceeds" and "Meets" outputs and changed the parameters to be greater than or equals
+- Swapped the "Exceeds" and "Meets" outputs 
+- Changed the parameters to be greater than or equals
 
 ## How did the tests help guide your fix?
 
@@ -44,16 +45,25 @@ https://github.com/marisa-baskin/unit8_lab1
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+
+- testSumEvenNumbers()
+- testOddNumbers()
+- testEmpty()
 
 ## What was the issue in the code?
--
+
+- There was an error because for loop was trying to access an out of range array element
+- The output was one higher than expected output
 
 ## What change did you make to fix it?
--
+
+- changed for loop to iterate through index 0 through values.length - 1
+- changed sum to initially equal 0 instead of 1
 
 ## How did the tests help guide your fix?
--
+
+- the range error was obvious from the error itself
+- the fact that the outputs were consistently over by 1 was a clue that it was in the initialized integer 
 
 ---
 
